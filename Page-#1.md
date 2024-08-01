@@ -1,0 +1,3 @@
+Hey y'all its me Tyler, were I write and post my writing but, 
+also a page to talk about almost anything...
+Btw this page is still in progress:)
